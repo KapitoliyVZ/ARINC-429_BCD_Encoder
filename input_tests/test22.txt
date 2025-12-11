@@ -1,0 +1,69 @@
+# ARINC 429 BCD Message Input File
+# Format: label,sdi,data,ssm
+# Lines starting with # are comments
+
+# 1: Distance To Go
+001,0,2750.4,0
+
+# 2: Time To Go
+002,0,145.3,0
+
+# 3: Cross Track Distance
+003,0,225.6,0
+
+# 4: Ground Speed
+012,0,650,0
+
+# 5: Track Angle (True)
+013,0,165.5,0
+
+# 6: Selected Vertical Speed
+020,0,-2200,3
+
+# 7: Selected EPR
+021,0,2.05,0
+
+# 8: Selected N1
+021,0,2750,0
+
+# 9: Selected Mach
+022,0,0.85,0
+
+# 10: Selected Heading
+023,0,177,0
+
+# 11: Selected Course
+024,0,154,0
+
+# 12: Selected Altitude
+025,0,41000,0
+
+# 13: Selected Airspeed
+026,0,423,0
+
+# 14: Universal Time Constant
+125,0,1545.5,0
+
+# 15: Radio Height
+165,0,2450.5,0
+
+# 16: Decision Height Selected
+170,0,200,0
+
+# 17: DME Distance
+201,0,257.86,0
+
+# 18: True Airspeed
+230,0,565,0
+
+# 19: Total Air Temp
+231,0,-25,3
+
+# 20: Altitude Rate
+232,0,-15250,3
+
+# 21: Static Air Temp
+233,0,13,0
+
+# 22: Baroset (ins Hg)
+235,0,29.92,0
